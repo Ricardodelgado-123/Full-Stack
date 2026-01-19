@@ -1,0 +1,131 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif; /* Fuente estándar y segura */
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Clase para centrar el contenido y dar márgenes */
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #cc0000; /* Rojo emergencia */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+section {
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+h2 {
+    text-align: center;
+    color: #cc0000;
+}
+
+/* ESTILOS DE LA GALERÍA (FLEXBOX BÁSICO) */
+.galeria {
+    display: flex; /* Esto pone los elementos uno al lado del otro */
+    justify-content: space-between;
+    flex-wrap: wrap; /* Permite que bajen si no caben */
+}
+
+.tarjeta {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 30%; /* Cada tarjeta ocupa un 30% del ancho */
+    margin-bottom: 20px;
+    text-align: center;
+    box-sizing: border-box; /* Asegura que el padding no rompa el ancho */
+}
+
+.tarjeta img {
+    max-width: 100%; /* La imagen se ajusta al tamaño de la tarjeta */
+    height: auto;
+}
+
+/* FORMULARIO */
+.fondo-gris {
+    background-color: #f4f4f4;
+}
+
+.formulario {
+    width: 60%;
+    margin: 0 auto; /* Centrar el formulario */
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+label {
+    display: block; /* Pone el texto arriba del input */
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%; /* Ocupan todo el ancho disponible */
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* --- DISEÑO RESPONSIVO (MEDIA QUERIES) --- */
+/* Cuando la pantalla sea de 768px o menos (Tabletas y Celulares) */
+@media (max-width: 768px) {
+    .tarjeta {
+        width: 100%; /* La tarjeta ocupa todo el ancho */
+        margin-bottom: 20px;
+    }
+
+    .formulario {
+        width: 100%; /* El formulario ocupa todo el ancho */
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+}
