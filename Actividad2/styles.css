@@ -1,0 +1,116 @@
+/* Reseteo básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 500px; /* Ancho máximo para PC, se adapta en móvil */
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* El input crece para ocupar el espacio disponible */
+input[type="text"] {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    background-color: #28a745; /* Verde para agregar */
+    transition: background 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+li span {
+    flex-grow: 1;
+}
+
+/* Clase para tarea completada */
+.completada {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Botones de acción */
+.btn-editar {
+    background-color: #ffc107;
+    color: black;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+}
+
+/* Responsividad para pantallas muy pequeñas */
+@media (max-width: 400px) {
+    .input-group {
+        flex-direction: column;
+    }
+    
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .acciones {
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        gap: 5px;
+        margin-top: 5px;
+    }
+}
